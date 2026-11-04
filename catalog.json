@@ -23,19 +23,20 @@
     {
       "id": "editor-zotero",
       "name": "Zotero",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": "Olli",
-      "description": "Keeps a .bib file in step with chosen Zotero folders and offers your library in the citation picker. Reads the local Zotero database and needs no account.",
+      "description": "Keeps a .bib file in step with chosen Zotero folders and offers your library in the citation picker, and cites from a DOI or arXiv id with checks for missing fields and retractions. Reads the local Zotero database, needs no account, and sends a DOI to Crossref, DataCite or the arXiv only when you look one up.",
       "api": 1,
       "permissions": [
         "read_project",
         "edit_documents",
-        "citations"
+        "citations",
+        "lookup_doi"
       ],
       "downloads": {
         "darwin-arm64": {
-          "url": "https://github.com/sudo-Oliver/editor-addons/releases/download/editor-zotero-v0.1.0/editor-zotero-0.1.0-darwin-arm64.tar.gz",
-          "sha256": "2dd20689100b5a9d1ae4a0bb53983404cd7759fdb064fd3e515b5b8ae9f20467"
+          "url": "https://github.com/sudo-Oliver/editor-addons/releases/download/editor-zotero-v0.2.0/editor-zotero-0.2.0-darwin-arm64.tar.gz",
+          "sha256": "ada479551904852fdcd18a03b5640a612401a6a0a8e0b2f8151a59dad4a3d4ff"
         }
       }
     }
