@@ -1,0 +1,43 @@
+{
+  "addons": [
+    {
+      "id": "editor-ai",
+      "name": "AI Agent",
+      "version": "0.2.0",
+      "author": "Olli",
+      "description": "An AI agent in a side panel that reads and edits your project, and asks first in Manual mode. Works with the claude program you installed, OpenAI-compatible services with your own key, and local models.",
+      "api": 1,
+      "permissions": [
+        "read_project",
+        "edit_documents",
+        "compile",
+        "secrets"
+      ],
+      "downloads": {
+        "darwin-arm64": {
+          "url": "https://github.com/sudo-Oliver/editor-addons/releases/download/editor-ai-v0.2.0/editor-ai-0.2.0-darwin-arm64.tar.gz",
+          "sha256": "e661bbddbe1456c29d9d4ede471565060becd0000b064b7217a1dea7ef6d6255"
+        }
+      }
+    },
+    {
+      "id": "editor-zotero",
+      "name": "Zotero",
+      "version": "0.1.0",
+      "author": "Olli",
+      "description": "Keeps a .bib file in step with chosen Zotero folders and offers your library in the citation picker. Reads the local Zotero database and needs no account.",
+      "api": 1,
+      "permissions": [
+        "read_project",
+        "edit_documents",
+        "citations"
+      ],
+      "downloads": {
+        "darwin-arm64": {
+          "url": "https://github.com/sudo-Oliver/editor-addons/releases/download/editor-zotero-v0.1.0/editor-zotero-0.1.0-darwin-arm64.tar.gz",
+          "sha256": "2dd20689100b5a9d1ae4a0bb53983404cd7759fdb064fd3e515b5b8ae9f20467"
+        }
+      }
+    }
+  ]
+}
