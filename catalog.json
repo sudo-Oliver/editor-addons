@@ -1,26 +1,6 @@
 {
   "addons": [
     {
-      "id": "editor-ai",
-      "name": "AI Agent",
-      "version": "0.2.0",
-      "author": "Olli",
-      "description": "An AI agent in a side panel that reads and edits your project, and asks first in Manual mode. Works with the claude program you installed, OpenAI-compatible services with your own key, and local models.",
-      "api": 1,
-      "permissions": [
-        "read_project",
-        "edit_documents",
-        "compile",
-        "secrets"
-      ],
-      "downloads": {
-        "darwin-arm64": {
-          "url": "https://github.com/sudo-Oliver/editor-addons/releases/download/editor-ai-v0.2.0/editor-ai-0.2.0-darwin-arm64.tar.gz",
-          "sha256": "e661bbddbe1456c29d9d4ede471565060becd0000b064b7217a1dea7ef6d6255"
-        }
-      }
-    },
-    {
       "id": "editor-zotero",
       "name": "Zotero",
       "version": "0.3.0",
